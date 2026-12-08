@@ -19,7 +19,7 @@ import streamlit as st
 # the real engine: the same scorer the CLI `score` verb drives. we import and
 # call it live below so the interactive section is not a re-implementation.
 from brief_calibration.claims import chance_verdict, check_claims
-from brief_calibration.fixture import fixture_provenance
+from brief_calibration.fixture import fixture_provenance, issue_coverage
 from brief_calibration.report import headline_lines
 from brief_calibration.score import Call, compute_score
 from pydantic import ValidationError
@@ -56,6 +56,12 @@ st.caption(
     "drift is observed brier minus the p*(1-p) floor a perfectly-calibrated "
     "forecaster would hit at that confidence."
 )
+
+coverage = issue_coverage()
+with st.expander(f"Public Field Brief coverage · {len(coverage['issues'])} issues · {coverage['eligible_forecasts']} scoreable forecasts"):
+    st.write(coverage["criterion"])
+    for issue in coverage["issues"]:
+        st.markdown(f"**{issue['week']}** · {issue['example']} [Read the issue]({issue['source']})")
 
 periods = list_periods()
 if not periods:

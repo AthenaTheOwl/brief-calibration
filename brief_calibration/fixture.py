@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+
 from pathlib import Path
 from typing import Optional
 
@@ -11,6 +13,10 @@ from brief_calibration.claims import PROVENANCES
 
 FIXTURE_DIR = Path("data") / "fixtures"
 PACKAGE_DEMO = Path(__file__).resolve().parent / "_demo"
+
+
+def issue_coverage() -> dict:
+    return json.loads(Path(__file__).with_name("issue_coverage.json").read_text(encoding="utf-8"))
 
 
 def fixture_directory(root: Optional[Path] = None) -> Path:

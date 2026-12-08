@@ -1,0 +1,42 @@
+{
+  "reviewed_on": "2026-12-08",
+  "eligible_forecasts": 0,
+  "criterion": "A dated prediction with an explicit probability assigned before its outcome and a resolution rule.",
+  "issues": [
+    {
+      "week": "2026-W45",
+      "title": "Eighty cents a bug bought 6.2% coverage",
+      "through": "2026-11-06",
+      "example": "The browser fixture reported seeded defects it recovered. The routing watchpoint asks for a future comparison.",
+      "source": "https://github.com/AthenaTheOwl/ai-field-brief/blob/ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3/briefs/2026-W45/brief.md"
+    },
+    {
+      "week": "2026-W46",
+      "title": "Four trials, three passes, a perfect score",
+      "through": "2026-11-13",
+      "example": "Three passes and one crash illustrate two denominators. The release gate is a policy choice.",
+      "source": "https://github.com/AthenaTheOwl/ai-field-brief/blob/ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3/briefs/2026-W46/brief.md"
+    },
+    {
+      "week": "2026-W47",
+      "title": "The model that did better with 29 reminders",
+      "through": "2026-11-20",
+      "example": "The 29-entry notebook was an observed comparison. The suggested rerun has no forecast probability.",
+      "source": "https://github.com/AthenaTheOwl/ai-field-brief/blob/ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3/briefs/2026-W47/brief.md"
+    },
+    {
+      "week": "2026-W48",
+      "title": "The tests passed. How many requests matched?",
+      "through": "2026-11-27",
+      "example": "The shadow replay compares two existing implementations. Its parity target is an acceptance criterion.",
+      "source": "https://github.com/AthenaTheOwl/ai-field-brief/blob/ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3/briefs/2026-W48/brief.md"
+    },
+    {
+      "week": "2026-W49",
+      "title": "Eight hours, two compute bills",
+      "through": "2026-12-04",
+      "example": "The 1.81 speed-up estimate and its interval come from a completed study. The follow-up asks for a paired comparison.",
+      "source": "https://github.com/AthenaTheOwl/ai-field-brief/blob/ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3/briefs/2026-W49/brief.md"
+    }
+  ]
+}

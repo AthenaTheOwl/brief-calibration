@@ -16,6 +16,7 @@ from typing import List, Optional
 from pydantic import ValidationError
 
 from brief_calibration.claims import provenance_label
+from brief_calibration.fixture import issue_coverage
 from brief_calibration.fixture import (
     FIXTURE_DIR,
     PACKAGE_DEMO,
@@ -204,9 +205,21 @@ def cmd_show(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_coverage(args: argparse.Namespace) -> int:
+    data = issue_coverage()
+    print(f"Forecast coverage reviewed {data['reviewed_on']}")
+    print(f"{len(data['issues'])} issues screened; {data['eligible_forecasts']} eligible forecasts.")
+    print(data["criterion"])
+    for row in data["issues"]:
+        print(f"{row['week']} | {row['example']}\n  {row['source']}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="brief_calibration")
     sub = p.add_subparsers(dest="cmd", required=True)
+    coverage = sub.add_parser("coverage", help="show the five published issues screened for scoreable forecasts")
+    coverage.set_defaults(func=cmd_coverage)
 
     v = sub.add_parser("validate", help="typed-validate the fixture")
     v.add_argument("--period", default=None, help="defaults to the newest shipped period")
