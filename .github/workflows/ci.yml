@@ -41,3 +41,11 @@ jobs:
                   if not compileall.compile_dir(str(path), quiet=1):
                       raise SystemExit(f"compile failed: {dir_name}")
           PY
+      - name: Test installed package outside the checkout
+        run: |
+          python -m pip install .
+          cd "$(mktemp -d)"
+          brief-cal show
+          brief-cal validate
+          brief-cal score
+          brief-cal memo

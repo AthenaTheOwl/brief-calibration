@@ -10,11 +10,20 @@ import yaml
 from brief_calibration.claims import PROVENANCES
 
 FIXTURE_DIR = Path("data") / "fixtures"
+PACKAGE_DEMO = Path(__file__).resolve().parent / "_demo"
+
+
+def fixture_directory(root: Optional[Path] = None) -> Path:
+    """Use the workspace's fixtures, falling back to the installed example."""
+    if root is not None:
+        return root / FIXTURE_DIR
+    if FIXTURE_DIR.exists() or not PACKAGE_DEMO.is_dir():
+        return FIXTURE_DIR
+    return PACKAGE_DEMO / FIXTURE_DIR
 
 
 def fixture_path(period: str, root: Optional[Path] = None) -> Path:
-    base = (root or Path(".")) / FIXTURE_DIR
-    return base / f"{period}-brief-calls.yaml"
+    return fixture_directory(root) / f"{period}-brief-calls.yaml"
 
 
 def read_fixture(period: str, root: Optional[Path] = None) -> dict:

@@ -102,6 +102,11 @@ world. Some calls sit unresolved past 180 days and are tagged as such.
 
 ## How to run
 
+The installed `brief-cal` command includes the synthetic Q2 fixture and ledger.
+Place your own fixtures in `data/fixtures/` to use them. `score` appends to
+`data/ledger/` in the current directory, and `memo` writes under `decisions/`.
+The installed `show` command reads your local ledger when available.
+
 ```bash
 uv sync
 

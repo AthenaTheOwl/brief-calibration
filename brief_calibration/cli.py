@@ -18,6 +18,8 @@ from pydantic import ValidationError
 from brief_calibration.claims import provenance_label
 from brief_calibration.fixture import (
     FIXTURE_DIR,
+    PACKAGE_DEMO,
+    fixture_directory,
     fixture_path,  # noqa: F401  (kept importable from cli)
     fixture_provenance,
     provenance_of,
@@ -34,7 +36,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 def discover_periods(root: Optional[Path] = None) -> List[str]:
     """Return all periods that have a shipped fixture, sorted ascending."""
-    base = (root or Path(".")) / FIXTURE_DIR
+    base = fixture_directory(root)
     if not base.exists():
         return []
     suffix = "-brief-calls.yaml"
@@ -141,12 +143,19 @@ def cmd_show(args: argparse.Namespace) -> int:
 
     no args, no writes, offline. defaults to the newest shipped period.
     """
-    period = args.period or latest_period(root=REPO_ROOT)
+    # In a checkout, show the committed dataset even when invoked elsewhere.
+    # In a wheel, local fixtures and generated ledgers take priority over the demo.
+    root = REPO_ROOT
+    if PACKAGE_DEMO.is_dir():
+        root = Path(".") if FIXTURE_DIR.exists() else PACKAGE_DEMO
+    period = args.period or latest_period(root=root)
     if period is None:
         print("show: no fixtures found under data/fixtures", file=sys.stderr)
         return 2
     try:
-        row = read_latest(period, root=REPO_ROOT)
+        if root == PACKAGE_DEMO and ledger_path(period).exists():
+            root = Path(".")
+        row = read_latest(period, root=root)
     except (FileNotFoundError, ValueError) as e:
         print(f"show: {e}", file=sys.stderr)
         print("show: run `score` first to write a ledger row.", file=sys.stderr)
@@ -184,14 +193,14 @@ def cmd_show(args: argparse.Namespace) -> int:
     print()
 
     try:
-        claims = headline_lines(row, fixture_provenance(period, root=REPO_ROOT))
+        claims = headline_lines(row, fixture_provenance(period, root=root))
     except ValueError as e:
         print(f"show: {e}", file=sys.stderr)
         return 2
     for line in claims:
         print(line)
     print()
-    print(f"source: {ledger_path(period, root=REPO_ROOT)}")
+    print(f"source: {ledger_path(period, root=root)}")
     return 0
 
 

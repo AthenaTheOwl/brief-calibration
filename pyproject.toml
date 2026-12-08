@@ -27,6 +27,10 @@ build-backend = "hatchling.build"
 [tool.hatch.build.targets.wheel]
 packages = ["brief_calibration"]
 
+[tool.hatch.build.targets.wheel.force-include]
+"data/fixtures/2026-Q2-brief-calls.yaml" = "brief_calibration/_demo/data/fixtures/2026-Q2-brief-calls.yaml"
+"data/ledger/2026-Q2.jsonl" = "brief_calibration/_demo/data/ledger/2026-Q2.jsonl"
+
 [tool.uv]
 package = true
 
