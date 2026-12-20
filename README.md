@@ -36,12 +36,12 @@ if a claim line is missing its n.
 
 ## Try it
 
-The December 8 coverage review screened the five public W45–W49 issues and
-found zero forecasts eligible for retrospective scoring. For example, the W49
-speed-up estimate describes a completed trial. The proposed follow-up contains
-no probability assigned before the outcome. The synthetic Q2 score below
-remains the worked example. Run `python -m brief_calibration coverage` for the
-five decisions and their frozen source links. [Coverage record](brief_calibration/issue_coverage.json)
+The December 20 coverage review spans seven public issues, W45–W51.
+Zero forecasts qualify for retrospective scoring. W51's four wins in seven
+comparisons come from a completed study. Its suggested holdout trial has
+no probability assigned in advance. Run `python -m brief_calibration coverage`
+for all seven decisions and their frozen issue links. The Q2 example below
+uses the five synthetic calls. [Coverage record](brief_calibration/issue_coverage.json)
 
 ```bash
 python -m brief_calibration show
