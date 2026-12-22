@@ -18,14 +18,14 @@ can start emitting structured predictions in the next weekly cycle.
 
 New:
 
-- `pyproject.toml` — Python 3.11, `uv`, `pyyaml`, `pydantic`,
+- `pyproject.toml`: Python 3.11, `uv`, `pyyaml`, `pydantic`,
   `jsonschema`, `click`
-- `cli/main.py` — `click` group with `ingest`
+- `cli/main.py`: `click` group with `ingest`
 - `src/__init__.py`
 - `src/ingest/__init__.py`
-- `src/ingest/brief_loader.py` — walks the Field Brief repo, returns
+- `src/ingest/brief_loader.py`: walks the Field Brief repo, returns
   brief-item paths
-- `src/ingest/predictions_extractor.py` — pulls predictions block,
+- `src/ingest/predictions_extractor.py`: pulls predictions block,
   validates, returns Prediction list
 - `schemas/predictions.schema.json`
 - `schemas/brief_item.schema.json`
@@ -45,9 +45,9 @@ New:
 
 Modified:
 
-- `README.md` — replace placeholder "How to run" with the real command
-- `specs/0001-foundation/tasks.md` — check off spec-0002 rows
-- `AGENTS.md` — point Gates section at the real scripts
+- `README.md`: replace placeholder "How to run" with the real command
+- `specs/0001-foundation/tasks.md`: check off spec-0002 rows
+- `AGENTS.md`: point Gates section at the real scripts
 
 ## Verification
 

@@ -1,14 +1,14 @@
-# Spec 0002 — Tasks (v0.1 calibration loop)
+# Spec 0002: Tasks (v0.1 calibration loop)
 
-This PR — the v0.1 useful slice:
+This PR, the v0.1 useful slice:
 
 - [x] R-BCL-020 `data/fixtures/2026-Q2-brief-calls.yaml` with 5 items
-- [x] R-BCL-021 `brief_calibration/cli.py` — `validate` subcommand
-- [x] R-BCL-022 `brief_calibration/score.py` — `compute_score`
-- [x] R-BCL-023 `brief_calibration/ledger.py` — append + read
-- [x] R-BCL-024 `brief_calibration/report.py` — `write_memo`
-- [x] R-BCL-025 `brief_calibration/cli.py` — `score` + `memo`
-- [x] R-BCL-025 `brief_calibration/__main__.py` — `python -m` entry
+- [x] R-BCL-021 `brief_calibration/cli.py`: `validate` subcommand
+- [x] R-BCL-022 `brief_calibration/score.py`: `compute_score`
+- [x] R-BCL-023 `brief_calibration/ledger.py`: append + read
+- [x] R-BCL-024 `brief_calibration/report.py`: `write_memo`
+- [x] R-BCL-025 `brief_calibration/cli.py`: `score` + `memo`
+- [x] R-BCL-025 `brief_calibration/__main__.py`: `python -m` entry
 - [x] R-BCL-026 `docs/METHODOLOGY.md` with "what revisits this"
 - [x] DEC-CAL-001 `decisions/DEC-CAL-001-rubric-v0.md`
 - [x] R-BCL-022 `tests/test_score.py`

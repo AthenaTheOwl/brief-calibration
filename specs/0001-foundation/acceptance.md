@@ -1,4 +1,4 @@
-# Spec 0001 — Acceptance (Brief Calibration)
+# Spec 0001: Acceptance (Brief Calibration)
 
 v0 (this scaffold PR) is done when:
 

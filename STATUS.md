@@ -19,7 +19,7 @@
 
 - no real Field Brief items scored yet: the 12-week backfill against the
   real Field Brief repo has not run
-- per-horizon scoring (30/60/90/180 days) — v0.1 collapses to one
+- per-horizon scoring (30/60/90/180 days): v0.1 collapses to one
   horizon per quarter
 - calibration-curve SVG in the memo
 - citation-uptake metric
@@ -41,7 +41,7 @@
    items within their horizon window. Reported per category.
 5. **source-pruning recommendations block** in the memo, consumable
    by the Source Decay Ledger sibling repo.
-6. **gates in CI** — at minimum, `pytest` on every PR and a memo
+6. **gates in CI**: at minimum, `pytest` on every PR and a memo
    voice check on memos.
 
 - Resolve factory defect: METHODOLOGY.md missing revisit section

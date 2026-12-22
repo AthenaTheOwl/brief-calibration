@@ -1,4 +1,4 @@
-# Spec 0002 — Acceptance (v0.1 calibration loop)
+# Spec 0002: Acceptance (v0.1 calibration loop)
 
 v0.1 is done when:
 
