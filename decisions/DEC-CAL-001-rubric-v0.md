@@ -1,4 +1,4 @@
-# DEC-CAL-001 — calibration rubric v0
+# DEC-CAL-001: calibration rubric v0
 
 - **date:** 2026-06-21
 - **status:** accepted
@@ -50,7 +50,7 @@ verdict and survives the first cycle.
 
 ## cross-references
 
-- `PRODUCT_BRIEF.md` — who this serves and the decision it helps
-- `SYSTEM_MAP.md` — the three modules and two data layers
-- `docs/METHODOLOGY.md` — the rubric and its revisit conditions
-- `specs/0002-design/` — the v0.1 spec set
+- `PRODUCT_BRIEF.md`: who this serves and the decision it helps
+- `SYSTEM_MAP.md`: the three modules and two data layers
+- `docs/METHODOLOGY.md`: the rubric and its revisit conditions
+- `specs/0002-design/`: the v0.1 spec set

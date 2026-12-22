@@ -1,12 +1,12 @@
-# Spec 0001 — Tasks (Brief Calibration)
+# Spec 0001: Tasks (Brief Calibration)
 
-First PR (the scaffold — this commit):
+First PR (the scaffold, this commit):
 
 - [x] R-BCL-001 scaffold: README + LICENSE + AGENTS.md + .gitignore
 - [x] R-BCL-001 specs/0001-foundation/{requirements,design,tasks,acceptance}.md
 - [x] R-BCL-001 docs/first-pr.md
 
-Second PR (foundation runnable code — schema + extractor):
+Second PR (foundation runnable code, schema + extractor):
 
 - [ ] R-BCL-002 `schemas/predictions.schema.json`
 - [ ] R-BCL-002 `schemas/brief_item.schema.json`

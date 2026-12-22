@@ -1,4 +1,4 @@
-# AGENTS.md — brief-calibration
+# AGENTS.md: brief-calibration
 
 Operating contract for AI agents (Claude, Codex, Cursor) working in
 this repo. Conventions match the rest of the AthenaTheOwl portfolio.
@@ -33,11 +33,11 @@ These roles exist in the spec ledger; v0 does not implement them.
 ## Gates (will land in spec 0002)
 
 - `voice_lint` on every memo and predictions file
-- `validate_schemas.py` — every `predictions.yaml` validates against
+- `validate_schemas.py`: every `predictions.yaml` validates against
   `schemas/predictions.schema.json`
-- `resolution_required.py` — every prediction whose horizon has passed
+- `resolution_required.py`: every prediction whose horizon has passed
   has a resolution field (true / false / unresolved-with-rationale)
-- `spec_check.py` — every `R-BCL-*` ID is implemented or tested by
+- `spec_check.py`: every `R-BCL-*` ID is implemented or tested by
   the time its parent PR merges
 
 ## Out of scope

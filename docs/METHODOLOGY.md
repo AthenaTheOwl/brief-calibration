@@ -27,9 +27,9 @@ explicit coin flip and is allowed but flagged in the memo.
 
 ## what counts as resolved
 
-- `outcome: true` — a public event (filing, statement, observable
+- `outcome: true`: a public event (filing, statement, observable
   outcome) matches the claim's resolution criteria within the horizon
-- `outcome: false` — the horizon passed and the resolution criteria
+- `outcome: false`: the horizon passed and the resolution criteria
   did not occur
 - Anything else is excluded from the score for this period and will
   be re-resolved next quarter

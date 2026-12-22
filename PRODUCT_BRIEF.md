@@ -28,7 +28,7 @@ the overall Brier score, the confidence buckets that drifted most, and
 one to three concrete follow-ups (retire a band, re-band a topic
 cluster, increase or decrease sample size at a horizon).
 
-Everything else in the repo — the ledger, the fixtures, the CLI — is
+Everything else in the repo (the ledger, the fixtures, the CLI) is
 plumbing for that one memo.
 
 ## what this is not
