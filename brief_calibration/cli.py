@@ -218,7 +218,7 @@ def cmd_coverage(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="brief_calibration")
     sub = p.add_subparsers(dest="cmd", required=True)
-    coverage = sub.add_parser("coverage", help="show the five published issues screened for scoreable forecasts")
+    coverage = sub.add_parser("coverage", help="show the published issues screened for scoreable forecasts")
     coverage.set_defaults(func=cmd_coverage)
 
     v = sub.add_parser("validate", help="typed-validate the fixture")

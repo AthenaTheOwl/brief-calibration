@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-12-20",
+  "reviewed_on": "2026-12-25",
   "eligible_forecasts": 0,
   "criterion": "A dated prediction with an explicit probability assigned before its outcome and a resolution rule.",
   "issues": [
@@ -51,6 +51,13 @@
       "through": "2026-12-18",
       "example": "Four of seven team scores exceed the starting agent in a published table. This is a count of observations. The proposed holdout and refund trials have no probability set in advance.",
       "source": "https://github.com/AthenaTheOwl/ai-field-brief/blob/d809bf4490f8c3dd1cbc4efce0fffc8f2d0d86da/briefs/2026-W51/brief.md"
+    },
+    {
+      "week": "2026-W52",
+      "title": "Of 861 planted attacks, 2% reached a reviewer and none was flagged.",
+      "through": "2026-12-25",
+      "example": "The 861 injections and the 0.2% to 13.8% harness range are results of completed tests. The scout items carry revisit dates and conditions with no probability attached.",
+      "source": "https://github.com/AthenaTheOwl/ai-field-brief/blob/beeb5906be9d1f99047636088b434f89932b7e49/briefs/2026-W52/brief.md"
     }
   ]
 }
