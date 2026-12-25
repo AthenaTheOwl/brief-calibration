@@ -36,11 +36,12 @@ if a claim line is missing its n.
 
 ## Try it
 
-The December 20 coverage review spans seven public issues, W45–W51.
-Zero forecasts qualify for retrospective scoring. W51's four wins in seven
-comparisons come from a completed study. Its suggested holdout trial has
-no probability assigned in advance. Run `python -m brief_calibration coverage`
-for all seven decisions and their frozen issue links. The Q2 example below
+The December 25 coverage review spans eight public issues, W45–W52.
+Zero forecasts qualify for retrospective scoring. W52's lead figure, 2% of
+861 planted attacks reaching a reviewer, is the result of a completed test.
+The issue's proposed trials and revisit dates carry no probability. Run
+`python -m brief_calibration coverage` for all eight decisions and their
+frozen issue links. The Q2 example below
 uses the five synthetic calls. [Coverage record](brief_calibration/issue_coverage.json)
 
 ```bash
